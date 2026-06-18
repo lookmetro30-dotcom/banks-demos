@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Banking Suite</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:linear-gradient(160deg,#001e35 0%,#00395d 100%);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px}
+.logo{text-align:center;margin-bottom:32px}
+.logo-icon{width:72px;height:72px;border-radius:18px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-size:36px}
+.logo h1{font-size:26px;font-weight:900;color:#fff;margin-bottom:4px}
+.logo p{font-size:14px;color:rgba(255,255,255,.5)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%;max-width:480px}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px 18px;cursor:pointer;text-decoration:none;transition:all .2s;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px}
+.card:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);border-color:rgba(0,174,239,.5)}
+.card-ico{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:2px}
+.card-name{font-size:15px;font-weight:800;color:#fff}
+.card-desc{font-size:11px;color:rgba(255,255,255,.45);line-height:1.4}
+.card.featured{grid-column:1/-1;background:rgba(0,174,239,.15);border-color:rgba(0,174,239,.4)}
+.foot{margin-top:28px;font-size:11px;color:rgba(255,255,255,.25);text-align:center}
+</style>
+</head>
+<body>
+<div class="logo">
+  <div class="logo-icon">&#x1F3E6;</div>
+  <h1>Banking Suite</h1>
+  <p>Select your bank to continue</p>
+</div>
+<div class="grid">
+  <a class="card featured" href="barclays-signup.html">
+    <div class="card-ico" style="background:rgba(0,174,239,.2)">&#x1F3E6;</div>
+    <div class="card-name">Barclays Online Banking</div>
+    <div class="card-desc">Sign up or log in to your personal Barclays account</div>
+  </a>
+  <a class="card" href="barclays.html">
+    <div class="card-ico" style="background:rgba(0,57,93,.4)">&#x1F985;</div>
+    <div class="card-name">Barclays Bank</div>
+    <div class="card-desc">Main Barclays banking portal</div>
+  </a>
+  <a class="card" href="mbway.html">
+    <div class="card-ico" style="background:rgba(232,53,44,.2)">&#x1F4B3;</div>
+    <div class="card-name">MB WAY Bank</div>
+    <div class="card-desc">Fast SEPA transfers &amp; payments</div>
+  </a>
+  <a class="card" href="capitalone.html">
+    <div class="card-ico" style="background:rgba(208,48,39,.2)">&#x1F4B8;</div>
+    <div class="card-name">Capital One</div>
+    <div class="card-desc">USD banking &amp; investments</div>
+  </a>
+</div>
+<div class="foot">256-bit SSL &bull; Bank-grade security &bull; &copy; 2026</div>
+</body>
+</html>
